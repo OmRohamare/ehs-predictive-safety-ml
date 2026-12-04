@@ -222,12 +222,22 @@ def load_data():
 
 @st.cache_resource
 def load_models(cache_buster: str):
-    sev_model = joblib.load(SEVERITY_MODEL_PATH)
-    del_model = joblib.load(DELAY_MODEL_PATH)
-    nlp_model = joblib.load(NLP_MODEL_PATH)
-    capa_rec = joblib.load(CAPA_RECOMMENDER_PATH)
-    metrics = json.loads(METRICS_PATH.read_text(encoding="utf-8"))
-    return sev_model, del_model, nlp_model, capa_rec, metrics
+    try:
+        sev_model = joblib.load(SEVERITY_MODEL_PATH)
+        del_model = joblib.load(DELAY_MODEL_PATH)
+        nlp_model = joblib.load(NLP_MODEL_PATH)
+        capa_rec = joblib.load(CAPA_RECOMMENDER_PATH)
+        metrics = json.loads(METRICS_PATH.read_text(encoding="utf-8"))
+        return sev_model, del_model, nlp_model, capa_rec, metrics
+    except Exception:
+        # Cross-version Python/NumPy/scikit-learn unpickle fallback: retrain cleanly in current runtime
+        train_all_models()
+        sev_model = joblib.load(SEVERITY_MODEL_PATH)
+        del_model = joblib.load(DELAY_MODEL_PATH)
+        nlp_model = joblib.load(NLP_MODEL_PATH)
+        capa_rec = joblib.load(CAPA_RECOMMENDER_PATH)
+        metrics = json.loads(METRICS_PATH.read_text(encoding="utf-8"))
+        return sev_model, del_model, nlp_model, capa_rec, metrics
 
 
 ensure_artifacts()
