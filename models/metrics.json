@@ -1,0 +1,158 @@
+{
+  "trained_at": "2026-12-04 19:06:37",
+  "training_rows": 2230,
+  "external_benchmark_rows": 425,
+  "plant1_observation_rows": 444,
+  "nlp_total_rows": 3099,
+  "severity_model": {
+    "accuracy": 0.6726,
+    "weighted_f1": 0.6754,
+    "labels": [
+      "Near Miss",
+      "No Severity",
+      "Low Severity",
+      "Medium Severity",
+      "High Severity"
+    ],
+    "confusion_matrix": [
+      [
+        131,
+        28,
+        3,
+        0,
+        0
+      ],
+      [
+        20,
+        79,
+        23,
+        0,
+        0
+      ],
+      [
+        0,
+        28,
+        55,
+        12,
+        0
+      ],
+      [
+        0,
+        4,
+        15,
+        24,
+        4
+      ],
+      [
+        0,
+        0,
+        2,
+        7,
+        11
+      ]
+    ],
+    "top_features": [
+      {
+        "feature": "Recent_Dept_Training_Hrs",
+        "importance": 0.1845
+      },
+      {
+        "feature": "PPE_Compliance",
+        "importance": 0.1547
+      },
+      {
+        "feature": "Experience_Months",
+        "importance": 0.1069
+      },
+      {
+        "feature": "Overtime_Hrs",
+        "importance": 0.094
+      },
+      {
+        "feature": "Hazard_Type_Sharp Edge / Cut",
+        "importance": 0.0614
+      },
+      {
+        "feature": "Hazard_Type_Machine Guarding",
+        "importance": 0.0524
+      },
+      {
+        "feature": "Shift_C Shift (Night)",
+        "importance": 0.0496
+      },
+      {
+        "feature": "Shift_A Shift (Day)",
+        "importance": 0.0476
+      },
+      {
+        "feature": "Hazard_Type_Housekeeping / Slip",
+        "importance": 0.0291
+      },
+      {
+        "feature": "Dept_Fiber",
+        "importance": 0.024
+      }
+    ]
+  },
+  "closure_delay_model": {
+    "accuracy": 0.7758,
+    "f1": 0.7024,
+    "roc_auc": 0.8468,
+    "top_features": [
+      {
+        "feature": "Target_Days",
+        "importance": 0.3254
+      },
+      {
+        "feature": "Recent_Dept_Training_Hrs",
+        "importance": 0.1577
+      },
+      {
+        "feature": "Report_Status_Not Submitted",
+        "importance": 0.1342
+      },
+      {
+        "feature": "Report_Status_Submitted",
+        "importance": 0.1075
+      },
+      {
+        "feature": "Overtime_Hrs",
+        "importance": 0.0371
+      },
+      {
+        "feature": "Hazard_Type_Electrical",
+        "importance": 0.0368
+      },
+      {
+        "feature": "Category_Near Miss",
+        "importance": 0.0347
+      },
+      {
+        "feature": "Hazard_Type_Machine Guarding",
+        "importance": 0.0289
+      },
+      {
+        "feature": "Category_Low Severity",
+        "importance": 0.0241
+      },
+      {
+        "feature": "Hazard_Type_Thermal / Hot Surface",
+        "importance": 0.0145
+      }
+    ]
+  },
+  "nlp_hazard_model": {
+    "accuracy": 0.9194,
+    "weighted_f1": 0.921,
+    "classes": [
+      "Chemical / Fumes",
+      "Electrical",
+      "Ergonomic / Tool Slip",
+      "Housekeeping / Slip",
+      "Machine Guarding",
+      "Material Handling / Vehicle",
+      "Sharp Edge / Cut",
+      "Thermal / Hot Surface"
+    ]
+  }
+}

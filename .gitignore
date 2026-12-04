@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Private local plant observation photos & raw company files (kept local only)
+data/plant1_observations/
+src/inspect_obs_excel.py
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

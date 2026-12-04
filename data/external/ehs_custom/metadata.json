@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "image_file": "sample_01.jpg",
+    "text": "A faraway photo of EHS workers in machine hall 2"
+  },
+  {
+    "id": 2,
+    "image_file": "sample_02.jpg",
+    "text": "A nearby photo of EHS workers in machine hall 2"
+  },
+  {
+    "id": 3,
+    "image_file": "sample_03.jpg",
+    "text": "A faraway photo of EHS workers in AMR control room"
+  },
+  {
+    "id": 4,
+    "image_file": "sample_04.jpg",
+    "text": "A nearby photo of EHS workers inspecting machine in AMR control room"
+  },
+  {
+    "id": 5,
+    "image_file": "sample_05.jpg",
+    "text": "A faraway photo of EHS workers at IREP south bank"
+  },
+  {
+    "id": 6,
+    "image_file": "sample_06.jpg",
+    "text": "A photo of EHS workers in HLRC control room"
+  },
+  {
+    "id": 7,
+    "image_file": "sample_07.jpg",
+    "text": "A photo of EHS workers inspecting machine in HLRC control room"
+  },
+  {
+    "id": 8,
+    "image_file": "sample_08.jpg",
+    "text": "A photo of EHS workers inspecting machine in AMR control room"
+  },
+  {
+    "id": 9,
+    "image_file": "sample_09.jpg",
+    "text": "A nearby photo of EHS workers inspecting machine in AMR control room"
+  },
+  {
+    "id": 10,
+    "image_file": "sample_10.jpg",
+    "text": "A photo of EHS worker inspecting machine in AMR control room"
+  },
+  {
+    "id": 11,
+    "image_file": "sample_11.jpg",
+    "text": "A faraway photo of EHS worker inspecting machine in AMR control room"
+  },
+  {
+    "id": 12,
+    "image_file": "sample_12.jpg",
+    "text": "A faraway photo of EHS workers inspecting machine in machine hall 1"
+  },
+  {
+    "id": 13,
+    "image_file": "sample_13.jpg",
+    "text": "A photo of EHs workers standing near stairs in machine hall 2"
+  }
+]

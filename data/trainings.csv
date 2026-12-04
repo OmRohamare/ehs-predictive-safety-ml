@@ -1,0 +1,371 @@
+Sr_No,Training_Date,Month,Dept,Training_Type,Training_Topic,Trainer_Name,Participants_Attended,Duration_Hrs,Training_Man_Hours
+1,2024-04-03,April,Insulation,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_D,50,0.56,28.0
+2,2024-04-07,April,Dispatch,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_D,14,0.38,5.32
+3,2024-04-09,April,HR & Admin,Classroom Training,Electrical Safety & Panel Inspection,Trainer_A,40,1.0,40.0
+4,2024-04-14,April,Insulation,Classroom Training,Fire Fighting Training,Trainer_D,48,1.25,60.0
+5,2024-04-18,April,Store,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_B,50,0.5,25.0
+6,2024-04-21,April,Baffle,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_A,48,0.75,36.0
+7,2024-04-21,April,Quality,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_A,45,0.75,33.75
+8,2024-04-23,April,Insulation,Classroom Training,Work Permit System & LOTO,Trainer_D,47,1.0,47.0
+9,2024-04-30,April,Baffle,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_B,42,0.75,31.5
+10,2024-05-10,May,R&D,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_B,44,0.5,22.0
+11,2024-05-11,May,Dispatch,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_D,50,0.94,47.0
+12,2024-05-13,May,Insulation,Classroom Training,Fire Fighting Training,Trainer_C,43,1.0,43.0
+13,2024-05-20,May,Insulation,Mock Drill,Emergency Evacuation Mock Drill,Trainer_A,45,0.75,33.75
+14,2024-05-21,May,Insulation,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_D,50,0.94,47.0
+15,2024-05-21,May,Quality,Mock Drill,Emergency Evacuation Mock Drill,Trainer_C,54,0.75,40.5
+16,2024-06-02,June,Store,Mock Drill,Emergency Evacuation Mock Drill,Trainer_D,17,1.25,21.25
+17,2024-06-02,June,HR & Admin,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_C,28,0.5,14.0
+18,2024-06-10,June,Fiber,Classroom Training,Work Permit System & LOTO,Trainer_A,19,1.0,19.0
+19,2024-06-16,June,PD,Classroom Training,Near Miss Awareness & Reporting,Trainer_A,24,0.5,12.0
+20,2024-06-17,June,Store,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_C,35,0.75,26.25
+21,2024-06-22,June,Baffle,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_B,18,1.0,18.0
+22,2024-06-27,June,Dispatch,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_B,49,0.75,36.75
+23,2024-07-04,July,Store,Mock Drill,Emergency Evacuation Mock Drill,Trainer_D,28,1.0,28.0
+24,2024-07-04,July,Dispatch,Classroom Training,Electrical Safety & Panel Inspection,Trainer_D,42,0.75,31.5
+25,2024-07-06,July,Dispatch,Classroom Training,Electrical Safety & Panel Inspection,Trainer_A,33,0.75,24.75
+26,2024-07-09,July,PD,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_B,10,1.88,18.8
+27,2024-07-09,July,HR & Admin,Classroom Training,Electrical Safety & Panel Inspection,Trainer_C,45,1.0,45.0
+28,2024-07-10,July,Insulation,Classroom Training,Work Permit System & LOTO,Trainer_A,36,0.75,27.0
+29,2024-07-10,July,Baffle,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_B,19,0.5,9.5
+30,2024-07-11,July,Store,Mock Drill,Emergency Evacuation Mock Drill,Trainer_A,27,1.25,33.75
+31,2024-07-12,July,PD,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_D,49,1.25,61.25
+32,2024-07-22,July,Dispatch,Classroom Training,Electrical Safety & Panel Inspection,Trainer_C,49,1.0,49.0
+33,2024-07-23,July,Insulation,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_A,45,0.75,33.75
+34,2024-07-25,July,Store,Classroom Training,Work Permit System & LOTO,Trainer_D,15,0.75,11.25
+35,2024-07-25,July,Insulation,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_B,31,0.38,11.78
+36,2024-07-26,July,Insulation,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_A,14,0.5,7.0
+37,2024-07-30,July,Baffle,Classroom Training,Fire Fighting Training,Trainer_D,44,0.75,33.0
+38,2024-08-02,August,Fiber,Mock Drill,Emergency Evacuation Mock Drill,Trainer_A,16,1.0,16.0
+39,2024-08-07,August,Baffle,Classroom Training,Fire Fighting Training,Trainer_C,23,1.0,23.0
+40,2024-08-07,August,HR & Admin,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_A,14,0.5,7.0
+41,2024-08-13,August,Insulation,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_D,31,0.94,29.14
+42,2024-08-14,August,Fiber,Classroom Training,Work Permit System & LOTO,Trainer_B,52,1.25,65.0
+43,2024-08-18,August,Baffle,Mock Drill,Emergency Evacuation Mock Drill,Trainer_D,10,1.25,12.5
+44,2024-08-31,August,Baffle,Classroom Training,Work Permit System & LOTO,Trainer_B,15,1.0,15.0
+45,2024-09-01,September,Insulation,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_D,37,0.38,14.06
+46,2024-09-02,September,R&D,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_A,35,0.5,17.5
+47,2024-09-04,September,Baffle,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_B,54,1.5,81.0
+48,2024-09-11,September,R&D,Classroom Training,Electrical Safety & Panel Inspection,Trainer_B,16,1.0,16.0
+49,2024-09-20,September,Store,Classroom Training,Near Miss Awareness & Reporting,Trainer_B,21,0.5,10.5
+50,2024-09-22,September,PD,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_A,55,1.88,103.4
+51,2024-09-23,September,Insulation,Classroom Training,Electrical Safety & Panel Inspection,Trainer_A,50,1.25,62.5
+52,2024-09-26,September,Baffle,Classroom Training,Work Permit System & LOTO,Trainer_B,37,0.75,27.75
+53,2024-09-29,September,Fiber,Classroom Training,Work Permit System & LOTO,Trainer_A,49,1.0,49.0
+54,2024-09-30,September,Fiber,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_C,37,0.38,14.06
+55,2024-10-02,October,Baffle,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_C,14,0.38,5.32
+56,2024-10-02,October,Baffle,Mock Drill,Emergency Evacuation Mock Drill,Trainer_A,42,1.0,42.0
+57,2024-10-06,October,Dispatch,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_A,28,0.5,14.0
+58,2024-10-11,October,PD,Classroom Training,Near Miss Awareness & Reporting,Trainer_D,44,0.38,16.72
+59,2024-10-21,October,Baffle,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_D,44,1.12,49.28
+60,2024-10-21,October,Baffle,Classroom Training,Near Miss Awareness & Reporting,Trainer_B,27,0.38,10.26
+61,2024-10-22,October,Baffle,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_C,42,0.75,31.5
+62,2024-10-24,October,Dispatch,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_B,39,0.62,24.18
+63,2024-10-25,October,Store,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_D,45,0.56,25.2
+64,2024-11-05,November,Baffle,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_C,48,1.5,72.0
+65,2024-11-08,November,Dispatch,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_C,17,0.94,15.98
+66,2024-11-14,November,Baffle,Mock Drill,Emergency Evacuation Mock Drill,Trainer_B,22,0.75,16.5
+67,2024-11-15,November,Insulation,Mock Drill,Emergency Evacuation Mock Drill,Trainer_A,52,1.0,52.0
+68,2024-11-24,November,Fiber,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_B,25,0.38,9.5
+69,2024-11-25,November,Dispatch,Classroom Training,Work Permit System & LOTO,Trainer_D,43,1.0,43.0
+70,2024-11-25,November,Baffle,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_C,20,0.38,7.6
+71,2024-11-25,November,Fiber,Classroom Training,Near Miss Awareness & Reporting,Trainer_A,36,0.62,22.32
+72,2024-11-29,November,Insulation,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_B,36,0.5,18.0
+73,2024-11-30,November,Dispatch,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_C,22,1.12,24.64
+74,2024-12-01,December,Baffle,Classroom Training,Work Permit System & LOTO,Trainer_B,31,0.75,23.25
+75,2024-12-05,December,Store,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_C,34,1.5,51.0
+76,2024-12-05,December,Dispatch,Classroom Training,Work Permit System & LOTO,Trainer_D,54,1.0,54.0
+77,2024-12-08,December,Dispatch,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_D,34,0.62,21.08
+78,2024-12-12,December,Dispatch,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_C,22,0.75,16.5
+79,2024-12-17,December,Quality,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_A,11,0.38,4.18
+80,2024-12-18,December,Baffle,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_A,35,1.0,35.0
+81,2024-12-21,December,Insulation,Classroom Training,Near Miss Awareness & Reporting,Trainer_C,30,0.5,15.0
+82,2024-12-21,December,HR & Admin,Classroom Training,Fire Fighting Training,Trainer_C,44,1.0,44.0
+83,2024-12-25,December,Insulation,Classroom Training,Electrical Safety & Panel Inspection,Trainer_B,20,1.25,25.0
+84,2024-12-26,December,Dispatch,Classroom Training,Electrical Safety & Panel Inspection,Trainer_B,53,0.75,39.75
+85,2024-12-28,December,Store,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_D,40,0.38,15.2
+86,2024-12-31,December,Baffle,Classroom Training,Fire Fighting Training,Trainer_A,10,0.75,7.5
+87,2025-01-07,January,Baffle,Mock Drill,Emergency Evacuation Mock Drill,Trainer_C,46,1.25,57.5
+88,2025-01-08,January,Baffle,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_A,10,1.12,11.2
+89,2025-01-11,January,Store,Classroom Training,Near Miss Awareness & Reporting,Trainer_B,43,0.5,21.5
+90,2025-01-14,January,PD,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_C,18,0.38,6.84
+91,2025-01-14,January,Fiber,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_A,55,1.12,61.6
+92,2025-01-15,January,Baffle,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_B,15,1.0,15.0
+93,2025-01-16,January,R&D,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_D,49,1.0,49.0
+94,2025-01-20,January,Insulation,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_C,54,1.12,60.48
+95,2025-01-20,January,Fiber,Classroom Training,Near Miss Awareness & Reporting,Trainer_B,24,0.62,14.88
+96,2025-01-21,January,Insulation,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_D,43,0.5,21.5
+97,2025-01-27,January,Store,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_A,39,1.5,58.5
+98,2025-01-27,January,Insulation,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_A,53,1.5,79.5
+99,2025-01-29,January,HR & Admin,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_D,32,0.5,16.0
+100,2025-01-29,January,R&D,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_A,37,0.38,14.06
+101,2025-01-31,January,PD,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_D,51,0.75,38.25
+102,2025-02-03,February,Fiber,Classroom Training,Near Miss Awareness & Reporting,Trainer_A,22,0.38,8.36
+103,2025-02-03,February,Insulation,Classroom Training,Electrical Safety & Panel Inspection,Trainer_C,52,1.0,52.0
+104,2025-02-04,February,Baffle,Classroom Training,Near Miss Awareness & Reporting,Trainer_C,52,0.5,26.0
+105,2025-02-04,February,Store,Classroom Training,Work Permit System & LOTO,Trainer_D,19,1.0,19.0
+106,2025-02-05,February,Store,Classroom Training,Near Miss Awareness & Reporting,Trainer_D,20,0.38,7.6
+107,2025-02-05,February,PD,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_C,46,0.62,28.52
+108,2025-02-06,February,Store,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_D,23,0.56,12.88
+109,2025-02-06,February,R&D,Classroom Training,Near Miss Awareness & Reporting,Trainer_A,10,0.62,6.2
+110,2025-02-11,February,PD,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_D,47,1.25,58.75
+111,2025-02-20,February,Baffle,Classroom Training,Work Permit System & LOTO,Trainer_A,53,0.75,39.75
+112,2025-02-21,February,Insulation,Classroom Training,Electrical Safety & Panel Inspection,Trainer_A,13,1.0,13.0
+113,2025-02-21,February,Baffle,Classroom Training,Fire Fighting Training,Trainer_D,43,1.0,43.0
+114,2025-02-24,February,Baffle,Classroom Training,Near Miss Awareness & Reporting,Trainer_A,47,0.38,17.86
+115,2025-02-26,February,Dispatch,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_D,34,0.62,21.08
+116,2025-03-02,March,HR & Admin,Classroom Training,Near Miss Awareness & Reporting,Trainer_B,51,0.5,25.5
+117,2025-03-03,March,Baffle,Classroom Training,Work Permit System & LOTO,Trainer_D,18,1.0,18.0
+118,2025-03-19,March,Insulation,Classroom Training,Work Permit System & LOTO,Trainer_A,25,1.0,25.0
+119,2025-03-26,March,PD,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_A,19,0.75,14.25
+120,2025-03-29,March,Store,Classroom Training,Near Miss Awareness & Reporting,Trainer_D,28,0.62,17.36
+121,2025-03-31,March,Store,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_A,40,0.75,30.0
+122,2025-03-31,March,Baffle,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_A,52,0.5,26.0
+123,2025-04-01,April,Fiber,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_B,54,0.62,33.48
+124,2025-04-04,April,Baffle,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_B,25,0.38,9.5
+125,2025-04-07,April,R&D,Classroom Training,Work Permit System & LOTO,Trainer_D,21,0.75,15.75
+126,2025-04-19,April,Dispatch,Classroom Training,Electrical Safety & Panel Inspection,Trainer_D,25,0.75,18.75
+127,2025-04-21,April,Baffle,Classroom Training,Work Permit System & LOTO,Trainer_B,23,0.75,17.25
+128,2025-04-21,April,Store,Classroom Training,Electrical Safety & Panel Inspection,Trainer_A,43,1.0,43.0
+129,2025-04-24,April,Baffle,Classroom Training,Electrical Safety & Panel Inspection,Trainer_B,17,1.25,21.25
+130,2025-04-25,April,Baffle,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_D,55,1.5,82.5
+131,2025-04-29,April,Dispatch,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_B,30,0.5,15.0
+132,2025-05-03,May,Quality,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_D,46,0.94,43.24
+133,2025-05-04,May,PD,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_A,40,0.5,20.0
+134,2025-05-06,May,Quality,Classroom Training,Work Permit System & LOTO,Trainer_A,23,1.25,28.75
+135,2025-05-07,May,Insulation,Classroom Training,Near Miss Awareness & Reporting,Trainer_A,35,0.5,17.5
+136,2025-05-08,May,Baffle,Classroom Training,Near Miss Awareness & Reporting,Trainer_B,53,0.5,26.5
+137,2025-05-10,May,Dispatch,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_B,40,1.0,40.0
+138,2025-05-11,May,Baffle,Mock Drill,Emergency Evacuation Mock Drill,Trainer_A,33,1.0,33.0
+139,2025-05-12,May,Fiber,Classroom Training,Work Permit System & LOTO,Trainer_C,39,1.0,39.0
+140,2025-05-13,May,Insulation,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_A,33,1.5,49.5
+141,2025-05-13,May,Fiber,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_B,42,0.62,26.04
+142,2025-05-14,May,HR & Admin,Mock Drill,Emergency Evacuation Mock Drill,Trainer_D,35,0.75,26.25
+143,2025-05-21,May,Fiber,Classroom Training,Work Permit System & LOTO,Trainer_A,45,1.0,45.0
+144,2025-05-25,May,Fiber,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_D,28,0.94,26.32
+145,2025-05-30,May,R&D,Classroom Training,Near Miss Awareness & Reporting,Trainer_A,28,0.62,17.36
+146,2025-05-30,May,Store,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_C,46,1.88,86.48
+147,2025-05-30,May,Baffle,Classroom Training,Near Miss Awareness & Reporting,Trainer_A,20,0.5,10.0
+148,2025-05-30,May,Baffle,Classroom Training,Electrical Safety & Panel Inspection,Trainer_B,24,0.75,18.0
+149,2025-06-01,June,Baffle,Mock Drill,Emergency Evacuation Mock Drill,Trainer_D,25,1.0,25.0
+150,2025-06-08,June,Insulation,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_D,21,1.5,31.5
+151,2025-06-11,June,Baffle,Classroom Training,Fire Fighting Training,Trainer_A,15,1.0,15.0
+152,2025-06-12,June,Store,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_B,11,0.38,4.18
+153,2025-06-13,June,Fiber,Classroom Training,Near Miss Awareness & Reporting,Trainer_A,18,0.38,6.84
+154,2025-06-13,June,Store,Classroom Training,Electrical Safety & Panel Inspection,Trainer_B,36,0.75,27.0
+155,2025-06-14,June,Quality,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_C,55,1.0,55.0
+156,2025-06-14,June,HR & Admin,Classroom Training,Electrical Safety & Panel Inspection,Trainer_D,44,1.0,44.0
+157,2025-06-16,June,Store,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_D,29,0.75,21.75
+158,2025-06-19,June,Insulation,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_D,54,1.0,54.0
+159,2025-06-22,June,Quality,Classroom Training,Near Miss Awareness & Reporting,Trainer_D,49,0.5,24.5
+160,2025-06-24,June,Baffle,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_A,49,1.88,92.12
+161,2025-06-25,June,Baffle,Mock Drill,Emergency Evacuation Mock Drill,Trainer_C,37,0.75,27.75
+162,2025-06-26,June,Dispatch,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_A,53,0.75,39.75
+163,2025-06-26,June,Dispatch,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_D,31,0.56,17.36
+164,2025-06-28,June,Fiber,Classroom Training,Near Miss Awareness & Reporting,Trainer_A,19,0.62,11.78
+165,2025-06-28,June,Baffle,Classroom Training,Fire Fighting Training,Trainer_D,37,1.0,37.0
+166,2025-06-29,June,Store,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_B,40,0.38,15.2
+167,2025-07-01,July,Insulation,Mock Drill,Emergency Evacuation Mock Drill,Trainer_A,24,1.0,24.0
+168,2025-07-03,July,R&D,Mock Drill,Emergency Evacuation Mock Drill,Trainer_A,41,1.0,41.0
+169,2025-07-07,July,Insulation,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_B,43,1.12,48.16
+170,2025-07-08,July,Store,Classroom Training,Near Miss Awareness & Reporting,Trainer_A,26,0.5,13.0
+171,2025-07-09,July,Baffle,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_A,47,0.75,35.25
+172,2025-07-10,July,Store,Classroom Training,Work Permit System & LOTO,Trainer_A,37,1.0,37.0
+173,2025-07-12,July,Fiber,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_C,10,0.56,5.6
+174,2025-07-15,July,Insulation,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_B,37,1.5,55.5
+175,2025-07-20,July,Dispatch,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_B,21,1.88,39.48
+176,2025-07-22,July,Dispatch,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_D,45,1.12,50.4
+177,2025-07-23,July,Dispatch,Classroom Training,Fire Fighting Training,Trainer_B,35,1.25,43.75
+178,2025-07-29,July,Insulation,Mock Drill,Emergency Evacuation Mock Drill,Trainer_A,16,1.0,16.0
+179,2025-07-31,July,Dispatch,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_A,27,1.12,30.24
+180,2025-08-05,August,Baffle,Classroom Training,Fire Fighting Training,Trainer_B,44,1.0,44.0
+181,2025-08-07,August,Store,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_C,13,0.94,12.22
+182,2025-08-10,August,Baffle,Classroom Training,Near Miss Awareness & Reporting,Trainer_D,52,0.38,19.76
+183,2025-08-11,August,Dispatch,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_D,18,1.0,18.0
+184,2025-08-11,August,HR & Admin,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_A,55,0.5,27.5
+185,2025-08-12,August,Store,Classroom Training,Fire Fighting Training,Trainer_A,11,0.75,8.25
+186,2025-08-17,August,R&D,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_B,18,0.38,6.84
+187,2025-08-17,August,Baffle,Classroom Training,Work Permit System & LOTO,Trainer_C,44,1.0,44.0
+188,2025-08-18,August,Insulation,Classroom Training,Electrical Safety & Panel Inspection,Trainer_D,13,1.25,16.25
+189,2025-08-23,August,R&D,Classroom Training,Work Permit System & LOTO,Trainer_B,11,1.0,11.0
+190,2025-08-23,August,Baffle,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_A,35,1.12,39.2
+191,2025-08-23,August,Insulation,Classroom Training,Near Miss Awareness & Reporting,Trainer_B,17,0.38,6.46
+192,2025-08-24,August,Insulation,Classroom Training,Fire Fighting Training,Trainer_B,15,0.75,11.25
+193,2025-09-01,September,Insulation,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_D,33,1.88,62.04
+194,2025-09-04,September,Dispatch,Classroom Training,Fire Fighting Training,Trainer_D,55,0.75,41.25
+195,2025-09-07,September,Baffle,Classroom Training,Fire Fighting Training,Trainer_D,20,0.75,15.0
+196,2025-09-11,September,R&D,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_B,27,0.38,10.26
+197,2025-09-16,September,Insulation,Classroom Training,Electrical Safety & Panel Inspection,Trainer_A,35,1.25,43.75
+198,2025-09-16,September,Dispatch,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_B,10,0.75,7.5
+199,2025-09-17,September,Fiber,Classroom Training,Near Miss Awareness & Reporting,Trainer_D,44,0.5,22.0
+200,2025-09-24,September,Store,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_B,15,0.5,7.5
+201,2025-09-25,September,Baffle,Classroom Training,Near Miss Awareness & Reporting,Trainer_C,43,0.38,16.34
+202,2025-09-25,September,Quality,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_B,31,0.94,29.14
+203,2025-09-26,September,Store,Classroom Training,Electrical Safety & Panel Inspection,Trainer_A,16,0.75,12.0
+204,2025-09-26,September,Fiber,Classroom Training,Near Miss Awareness & Reporting,Trainer_D,48,0.5,24.0
+205,2025-09-29,September,Baffle,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_B,25,1.0,25.0
+206,2025-09-29,September,Insulation,Classroom Training,Fire Fighting Training,Trainer_A,46,1.0,46.0
+207,2025-10-01,October,R&D,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_B,34,0.62,21.08
+208,2025-10-06,October,Quality,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_C,27,1.0,27.0
+209,2025-10-11,October,Baffle,Classroom Training,Near Miss Awareness & Reporting,Trainer_A,25,0.5,12.5
+210,2025-10-12,October,Insulation,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_B,53,0.75,39.75
+211,2025-10-12,October,Dispatch,Classroom Training,Electrical Safety & Panel Inspection,Trainer_B,43,1.25,53.75
+212,2025-10-16,October,Dispatch,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_A,19,0.5,9.5
+213,2025-10-25,October,Dispatch,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_D,31,1.25,38.75
+214,2025-10-27,October,Insulation,Classroom Training,Near Miss Awareness & Reporting,Trainer_D,36,0.5,18.0
+215,2025-10-27,October,R&D,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_A,55,1.0,55.0
+216,2025-10-29,October,Store,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_C,40,1.0,40.0
+217,2025-11-08,November,HR & Admin,Classroom Training,Fire Fighting Training,Trainer_B,34,1.0,34.0
+218,2025-11-10,November,Baffle,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_B,29,0.5,14.5
+219,2025-11-13,November,Insulation,Classroom Training,Near Miss Awareness & Reporting,Trainer_B,55,0.5,27.5
+220,2025-11-17,November,Dispatch,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_C,10,0.75,7.5
+221,2025-11-22,November,Insulation,Classroom Training,Fire Fighting Training,Trainer_C,34,1.25,42.5
+222,2025-11-23,November,Store,Classroom Training,Electrical Safety & Panel Inspection,Trainer_B,39,1.25,48.75
+223,2025-11-23,November,Insulation,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_A,11,0.38,4.18
+224,2025-12-01,December,Quality,Classroom Training,Fire Fighting Training,Trainer_D,48,0.75,36.0
+225,2025-12-07,December,Insulation,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_D,48,1.0,48.0
+226,2025-12-10,December,R&D,Classroom Training,Electrical Safety & Panel Inspection,Trainer_B,39,1.0,39.0
+227,2025-12-11,December,Insulation,Classroom Training,Work Permit System & LOTO,Trainer_B,36,1.0,36.0
+228,2025-12-12,December,Insulation,Classroom Training,Work Permit System & LOTO,Trainer_C,24,1.0,24.0
+229,2025-12-14,December,Fiber,Classroom Training,Fire Fighting Training,Trainer_C,13,1.0,13.0
+230,2025-12-14,December,Baffle,Classroom Training,Near Miss Awareness & Reporting,Trainer_D,10,0.62,6.2
+231,2025-12-15,December,Fiber,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_C,46,0.94,43.24
+232,2025-12-17,December,Baffle,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_B,10,1.12,11.2
+233,2025-12-28,December,Fiber,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_B,54,0.5,27.0
+234,2025-12-29,December,Fiber,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_D,53,0.5,26.5
+235,2025-12-30,December,Quality,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_D,36,1.0,36.0
+236,2025-12-30,December,Store,Classroom Training,Work Permit System & LOTO,Trainer_D,45,1.0,45.0
+237,2026-01-05,January,Fiber,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_B,43,1.25,53.75
+238,2026-01-05,January,Quality,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_C,24,0.75,18.0
+239,2026-01-08,January,Baffle,Classroom Training,Electrical Safety & Panel Inspection,Trainer_B,43,1.0,43.0
+240,2026-01-10,January,Quality,Classroom Training,Electrical Safety & Panel Inspection,Trainer_B,24,0.75,18.0
+241,2026-01-17,January,R&D,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_B,47,1.25,58.75
+242,2026-01-26,January,Baffle,Mock Drill,Emergency Evacuation Mock Drill,Trainer_A,21,1.0,21.0
+243,2026-01-30,January,PD,Classroom Training,Work Permit System & LOTO,Trainer_A,14,1.0,14.0
+244,2026-01-31,January,Dispatch,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_A,42,0.94,39.48
+245,2026-02-03,February,Dispatch,Mock Drill,Emergency Evacuation Mock Drill,Trainer_B,51,1.0,51.0
+246,2026-02-09,February,Baffle,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_D,53,0.75,39.75
+247,2026-02-12,February,HR & Admin,Classroom Training,Work Permit System & LOTO,Trainer_A,43,1.25,53.75
+248,2026-02-14,February,HR & Admin,Classroom Training,Electrical Safety & Panel Inspection,Trainer_B,22,1.25,27.5
+249,2026-02-14,February,Fiber,Mock Drill,Emergency Evacuation Mock Drill,Trainer_B,20,1.0,20.0
+250,2026-02-14,February,HR & Admin,Classroom Training,Work Permit System & LOTO,Trainer_C,17,0.75,12.75
+251,2026-02-15,February,HR & Admin,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_B,51,0.5,25.5
+252,2026-02-24,February,Insulation,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_A,22,0.75,16.5
+253,2026-02-28,February,Insulation,Classroom Training,Electrical Safety & Panel Inspection,Trainer_B,20,1.0,20.0
+254,2026-03-03,March,Baffle,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_D,30,1.0,30.0
+255,2026-03-07,March,Store,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_C,18,0.5,9.0
+256,2026-03-18,March,Baffle,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_D,25,1.88,47.0
+257,2026-03-19,March,Quality,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_A,24,0.75,18.0
+258,2026-03-22,March,Insulation,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_A,41,0.38,15.58
+259,2026-03-22,March,R&D,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_D,49,0.75,36.75
+260,2026-03-23,March,Fiber,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_A,35,0.62,21.7
+261,2026-03-24,March,Store,Classroom Training,Near Miss Awareness & Reporting,Trainer_B,33,0.62,20.46
+262,2026-03-25,March,Baffle,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_D,51,0.38,19.38
+263,2026-03-27,March,Store,Classroom Training,Work Permit System & LOTO,Trainer_C,42,1.25,52.5
+264,2026-03-27,March,Fiber,Classroom Training,Work Permit System & LOTO,Trainer_C,11,1.0,11.0
+265,2026-03-29,March,R&D,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_B,12,0.5,6.0
+266,2026-03-31,March,Baffle,Mock Drill,Emergency Evacuation Mock Drill,Trainer_D,50,0.75,37.5
+267,2026-04-01,April,Baffle,Mock Drill,Emergency Evacuation Mock Drill,Trainer_A,16,0.75,12.0
+268,2026-04-03,April,HR & Admin,Classroom Training,Electrical Safety & Panel Inspection,Trainer_A,37,0.75,27.75
+269,2026-04-06,April,Fiber,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_D,36,1.5,54.0
+270,2026-04-07,April,Store,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_B,10,0.5,5.0
+271,2026-04-08,April,Dispatch,Classroom Training,Near Miss Awareness & Reporting,Trainer_D,16,0.62,9.92
+272,2026-04-12,April,Dispatch,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_D,52,1.0,52.0
+273,2026-04-16,April,Quality,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_A,49,1.0,49.0
+274,2026-04-24,April,Store,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_D,49,0.5,24.5
+275,2026-04-24,April,HR & Admin,Classroom Training,Near Miss Awareness & Reporting,Trainer_C,31,0.5,15.5
+276,2026-04-26,April,HR & Admin,Classroom Training,Fire Fighting Training,Trainer_A,28,0.75,21.0
+277,2026-04-26,April,Fiber,Classroom Training,Electrical Safety & Panel Inspection,Trainer_B,16,1.0,16.0
+278,2026-04-30,April,Fiber,Classroom Training,Near Miss Awareness & Reporting,Trainer_A,17,0.62,10.54
+279,2026-05-02,May,Dispatch,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_A,32,0.75,24.0
+280,2026-05-05,May,HR & Admin,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_A,12,0.94,11.28
+281,2026-05-05,May,Baffle,Classroom Training,Electrical Safety & Panel Inspection,Trainer_D,33,1.0,33.0
+282,2026-05-07,May,Store,Classroom Training,Work Permit System & LOTO,Trainer_C,30,0.75,22.5
+283,2026-05-10,May,Fiber,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_C,22,1.25,27.5
+284,2026-05-17,May,Store,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_A,34,1.88,63.92
+285,2026-05-19,May,Baffle,Classroom Training,Near Miss Awareness & Reporting,Trainer_C,31,0.5,15.5
+286,2026-05-20,May,Store,Classroom Training,Electrical Safety & Panel Inspection,Trainer_A,45,1.0,45.0
+287,2026-05-20,May,Baffle,Classroom Training,Near Miss Awareness & Reporting,Trainer_D,42,0.62,26.04
+288,2026-05-25,May,Store,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_D,38,0.94,35.72
+289,2026-05-27,May,Fiber,Classroom Training,Fire Fighting Training,Trainer_C,47,0.75,35.25
+290,2026-05-28,May,Insulation,Mock Drill,Emergency Evacuation Mock Drill,Trainer_B,21,1.0,21.0
+291,2026-06-01,June,Store,Classroom Training,Electrical Safety & Panel Inspection,Trainer_D,40,1.0,40.0
+292,2026-06-18,June,Baffle,Classroom Training,Fire Fighting Training,Trainer_D,23,1.0,23.0
+293,2026-06-25,June,Baffle,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_B,35,0.62,21.7
+294,2026-06-25,June,R&D,Classroom Training,Near Miss Awareness & Reporting,Trainer_A,41,0.38,15.58
+295,2026-06-28,June,Baffle,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_B,12,0.38,4.56
+296,2026-06-28,June,R&D,Mock Drill,Emergency Evacuation Mock Drill,Trainer_A,55,1.0,55.0
+297,2026-06-30,June,Baffle,Mock Drill,Emergency Evacuation Mock Drill,Trainer_D,33,1.0,33.0
+298,2026-07-01,July,Dispatch,Mock Drill,Emergency Evacuation Mock Drill,Trainer_D,31,1.25,38.75
+299,2026-07-01,July,Quality,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_D,44,0.5,22.0
+300,2026-07-04,July,Baffle,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_D,44,0.38,16.72
+301,2026-07-07,July,Dispatch,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_A,12,1.5,18.0
+302,2026-07-08,July,Baffle,Classroom Training,Fire Fighting Training,Trainer_B,48,1.0,48.0
+303,2026-07-09,July,Dispatch,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_A,44,0.38,16.72
+304,2026-07-09,July,Baffle,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_A,28,0.94,26.32
+305,2026-07-10,July,PD,Classroom Training,Electrical Safety & Panel Inspection,Trainer_A,34,1.0,34.0
+306,2026-07-13,July,Fiber,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_C,44,0.5,22.0
+307,2026-07-14,July,PD,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_B,51,0.75,38.25
+308,2026-07-15,July,Store,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_B,42,0.5,21.0
+309,2026-07-15,July,Insulation,Classroom Training,Work Permit System & LOTO,Trainer_A,17,1.0,17.0
+310,2026-07-17,July,Fiber,Classroom Training,Fire Fighting Training,Trainer_D,40,1.0,40.0
+311,2026-07-18,July,Insulation,Mock Drill,Emergency Evacuation Mock Drill,Trainer_B,41,1.0,41.0
+312,2026-07-20,July,HR & Admin,Classroom Training,Electrical Safety & Panel Inspection,Trainer_A,28,0.75,21.0
+313,2026-07-21,July,Store,Classroom Training,Work Permit System & LOTO,Trainer_D,30,1.25,37.5
+314,2026-07-29,July,Baffle,Mock Drill,Emergency Evacuation Mock Drill,Trainer_A,22,1.0,22.0
+315,2026-08-04,August,Store,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_B,43,0.75,32.25
+316,2026-08-04,August,Store,Classroom Training,Fire Fighting Training,Trainer_B,21,1.25,26.25
+317,2026-08-07,August,HR & Admin,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_C,13,0.62,8.06
+318,2026-08-08,August,Baffle,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_A,24,0.5,12.0
+319,2026-08-08,August,Dispatch,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_B,14,1.5,21.0
+320,2026-08-13,August,Baffle,Classroom Training,Electrical Safety & Panel Inspection,Trainer_C,27,0.75,20.25
+321,2026-08-16,August,Baffle,Mock Drill,Emergency Evacuation Mock Drill,Trainer_A,41,1.0,41.0
+322,2026-08-17,August,Dispatch,Classroom Training,Fire Fighting Training,Trainer_D,22,1.0,22.0
+323,2026-08-21,August,R&D,Classroom Training,Fire Fighting Training,Trainer_C,20,1.25,25.0
+324,2026-08-26,August,Store,Classroom Training,Fire Fighting Training,Trainer_D,17,1.0,17.0
+325,2026-08-27,August,Baffle,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_D,23,1.5,34.5
+326,2026-08-31,August,Quality,Classroom Training,Fire Fighting Training,Trainer_C,49,1.0,49.0
+327,2026-09-07,September,Insulation,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_C,47,0.38,17.86
+328,2026-09-10,September,PD,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_D,53,0.62,32.86
+329,2026-09-11,September,Baffle,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_D,22,1.88,41.36
+330,2026-09-15,September,Baffle,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_C,10,1.5,15.0
+331,2026-09-17,September,Dispatch,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_A,37,0.75,27.75
+332,2026-09-25,September,Store,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_B,19,1.88,35.72
+333,2026-09-25,September,Fiber,Classroom Training,Near Miss Awareness & Reporting,Trainer_D,47,0.62,29.14
+334,2026-09-26,September,Baffle,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_D,50,1.12,56.0
+335,2026-09-27,September,Baffle,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_A,12,1.12,13.44
+336,2026-09-28,September,Baffle,Mock Drill,Emergency Evacuation Mock Drill,Trainer_A,43,0.75,32.25
+337,2026-09-28,September,Insulation,Mock Drill,Emergency Evacuation Mock Drill,Trainer_C,24,1.0,24.0
+338,2026-09-30,September,Store,Mock Drill,Emergency Evacuation Mock Drill,Trainer_B,28,0.75,21.0
+339,2026-09-30,September,Dispatch,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_D,39,1.25,48.75
+340,2026-10-02,October,Baffle,Classroom Training,Electrical Safety & Panel Inspection,Trainer_D,54,1.0,54.0
+341,2026-10-02,October,Baffle,Classroom Training,Electrical Safety & Panel Inspection,Trainer_A,31,1.0,31.0
+342,2026-10-03,October,HR & Admin,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_A,17,1.25,21.25
+343,2026-10-03,October,Dispatch,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_D,16,0.5,8.0
+344,2026-10-09,October,Quality,Classroom Training,Fire Fighting Training,Trainer_B,33,1.0,33.0
+345,2026-10-13,October,Store,Classroom Training,Fire Fighting Training,Trainer_B,12,0.75,9.0
+346,2026-10-19,October,Insulation,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_C,24,0.75,18.0
+347,2026-10-25,October,Quality,Classroom Training,Electrical Safety & Panel Inspection,Trainer_B,12,0.75,9.0
+348,2026-10-29,October,Dispatch,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_A,53,1.88,99.64
+349,2026-10-30,October,HR & Admin,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_C,23,0.5,11.5
+350,2026-11-03,November,Insulation,Classroom Training,Electrical Safety & Panel Inspection,Trainer_B,13,1.0,13.0
+351,2026-11-05,November,Insulation,Classroom Training,Near Miss Awareness & Reporting,Trainer_D,47,0.5,23.5
+352,2026-11-06,November,Insulation,Classroom Training,"Chemical Handling, MSDS & Spill Control",Trainer_A,15,1.0,15.0
+353,2026-11-11,November,Baffle,Toolbox Talk,Ergonomics & Safe Tool Selection,Trainer_D,38,0.38,14.44
+354,2026-11-17,November,Dispatch,Mock Drill,Emergency Evacuation Mock Drill,Trainer_C,55,1.25,68.75
+355,2026-11-18,November,Dispatch,Classroom Training,Work Permit System & LOTO,Trainer_D,49,0.75,36.75
+356,2026-11-19,November,HR & Admin,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_D,37,1.12,41.44
+357,2026-11-19,November,Dispatch,Classroom Training,Electrical Safety & Panel Inspection,Trainer_D,24,0.75,18.0
+358,2026-11-29,November,Quality,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_C,40,0.94,37.6
+359,2026-12-04,December,Fiber,Classroom Training,Fire Fighting Training,Trainer_C,38,0.75,28.5
+360,2026-12-04,December,Baffle,Classroom Training,Fire Fighting Training,Trainer_C,41,1.0,41.0
+361,2026-11-22,November,Baffle,Classroom Training,Electrical Safety & Panel Inspection,Trainer_C,37,0.75,27.75
+362,2026-11-24,November,Insulation,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_A,32,1.88,60.16
+363,2026-12-03,December,Fiber,Classroom Training,Near Miss Awareness & Reporting,Trainer_A,12,0.38,4.56
+364,2026-11-28,November,HR & Admin,Mock Drill,Emergency Evacuation Mock Drill,Trainer_C,17,1.0,17.0
+365,2026-11-26,November,PD,Classroom Training,Work Permit System & LOTO,Trainer_B,27,0.75,20.25
+366,2026-11-28,November,HR & Admin,Mock Drill,Emergency Evacuation Mock Drill,Trainer_B,13,0.75,9.75
+367,2026-11-28,November,Baffle,Toolbox Talk,Safe Handling of Sharp Edges & Blades,Trainer_B,18,0.5,9.0
+368,2026-12-03,December,Insulation,Mock Drill,Emergency Evacuation Mock Drill,Trainer_C,27,1.0,27.0
+369,2026-12-03,December,Fiber,On-the-Job Training,Forklift & Stacker Defensive Operation,Trainer_D,10,1.88,18.8
+370,2026-11-29,November,PD,On-the-Job Training,Machine Guarding & Pinch Point Safety,Trainer_A,18,0.56,10.08
